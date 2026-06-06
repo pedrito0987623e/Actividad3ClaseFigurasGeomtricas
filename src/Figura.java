@@ -4,12 +4,12 @@ public class Figura {
     public Figura() {
     }
 
-    // Método general para el área
+    // el metodo para el area
     public double calcularArea() {
         return 0.0;
     }
 
-    // Método general para el perímetro (¡Nombre completo!)
+    // y metodo para el perimetro muy simple
     public double calcularPerimetro() {
         return 0.0;
     }
